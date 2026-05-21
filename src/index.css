@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+
+@theme{
+  --font-publicSans: "Public Sans", sans-serif;
+  --color-green500: #32d25d;
+  --color-cyan400: #2cb6d8;
+  --color-grey600: #9698a6;
+  --color-gray100: #f3f4f6;
+  --color-gray50: #fafafa;
+  --color-blue950: #2d314d;
+  --color-green500op50: #32d25d8c;
+  --color-cyan400op50: #2cb6d88a;
+  --color-lightgreen: #3dff71;
+  --color-lightblue: #39d7ff;
+}
+
+.gradient-border-bottom {
+  position: relative;
+}
+
+.gradient-border-bottom::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background: linear-gradient(to left, #32d25d, #2cb6d8);
+  transition: width 0.3s ease;
+}
+
+.gradient-border-bottom:hover::after {
+  width: 100%;
+}
